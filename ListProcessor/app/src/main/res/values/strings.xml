@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">List Processor</string>
+    <string name="action_settings">Settings</string>
+    <string name="initial_message">Any Boat Data will display here</string>
+    <string name="opt1">Show list</string>
+    <string name="opt2">Load List from Web</string>
+    <string name="opt3">Add Boat from Assets</string>
+    <string name="opt4">Show Boat Details</string>
+    <string name="opt5">Remove Boat</string>
+    <string name="opt6">Average Price</string>
+    <string name="opt7">All Diesel Boats</string>
+
+    <string name="text_web">Enter the URL from a browser </string>
+    <string name="button_web">Load all Boats</string>
+    <string name="title_activity_web_boat">Boat from the Web</string>
+    <string name="boat_web"><b><u>Load Boats from Web</u></b>\n\nEnter the Web URL to load boat details
+        onto the list.\nThen press the button.\n</string>
+
+    <string name="add_boat">Enter the File from Assets</string>
+    <string name="button_assets">Add the Boat</string>
+    <string name="title_activity_assets_boat">Add Boat Activity</string>
+    <string name="boat_assets"><b><u>Adds a New Boat to the List</u></b>\n\nEnter the name of the file
+        from the assets folder.\nThen press the button.\n</string>
+
+    <string name="reg_boat">Enter Registration Number</string>
+    <string name="button_reg">Show Details</string>
+    <string name="title_activity_RegNum_Details">Show Boat Information</string>
+    <string name="boat_details"><b><u>Shows Boat from the List</u></b>\n\nEnter the registration number
+        of the boat from the list. Make sure all letters are uppercase.\nThen press the button.\n</string>
+
+    <string name="remove_boat">Enter Registration Number</string>
+    <string name="button_remove">Remove the Boat</string>
+    <string name="title_activity_Remove_Boat">Remove Boat Activity</string>
+    <string name="boat_out"><b><u>Removes a New Boat from the List</u></b>\n\nEnter the registration number
+        of the boat from the list. Make sure all letters are uppercase.\nThen press the button.\n</string>
+
+</resources>

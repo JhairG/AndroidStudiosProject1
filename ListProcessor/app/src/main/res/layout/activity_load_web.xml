@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:id="@+id/myCoordinatorLayout"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/main">
+
+        <ScrollView android:id="@+id/SCROLLER_ID"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical"
+            android:fillViewport="true">
+
+            <TextView android:id="@+id/boat_web"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:gravity="center"
+                android:text="@string/boat_web"/>
+
+        </ScrollView>
+
+        <View android:layout_width="fill_parent"
+            android:layout_height="0.5dp"
+            android:background="#000000"/>
+
+
+        <View android:layout_width="fill_parent"
+            android:layout_height="0.5dp"
+            android:background="#000000"/>
+
+        <EditText
+            android:id="@+id/text_web"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="@string/text_web" />
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:backgroundTint="#1421CC"
+            android:onClick="boatWeb"
+            android:text="@string/button_web" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
